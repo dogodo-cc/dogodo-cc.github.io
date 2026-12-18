@@ -1,0 +1,1 @@
+import{J as e,n as t,ot as n,q as r}from"./chunks/framework.DCP1jfH_.js";var i=JSON.parse(`{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"work/cocos/index.md","filePath":"work/cocos/index.md"}`),a=t({name:`work/cocos/index.md`},[[`render`,function(t,i,a,o,s,c){return n(),r(`div`,null,[...i[0]||=[e("",1)]])}]]);export{i as __pageData,a as default};

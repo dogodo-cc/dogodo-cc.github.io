@@ -1,0 +1,1 @@
+import{J as e,n as t,ot as n,q as r}from"./chunks/framework.DCP1jfH_.js";var i=JSON.parse(`{"title":"乡戏","description":"","frontmatter":{},"headers":[],"relativePath":"article/2009/乡戏.md","filePath":"article/2009/乡戏.md"}`),a=t({name:`article/2009/乡戏.md`},[[`render`,function(t,i,a,o,s,c){return n(),r(`div`,null,[...i[0]||=[e("",15)]])}]]);export{i as __pageData,a as default};
