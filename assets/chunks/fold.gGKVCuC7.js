@@ -1,0 +1,1 @@
+import{I as e,U as t}from"./theme.z4fG7Nn0.js";function n(n,r){if(!n.startsWith(`@{`)||!n.endsWith(`}`))return;let{value:i,diagnostics:a}=e(n.slice(1));if(!a.some(e=>e.severity===`error`)&&t(i)&&Object.keys(i).length===1)return r.find(e=>e===i.view)}function r(e){return n(e,[`collapsed`])!==void 0}export{r as n,n as t};

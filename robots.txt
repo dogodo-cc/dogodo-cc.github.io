@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weihai.dogodo.cc/sitemap.xml
